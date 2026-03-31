@@ -13,5 +13,14 @@ namespace PraktikumADO
         {
             InitializeComponent();
         }
+        private void Koneksi()
+        {
+            conn = new SqlConnection(
+               "Data Source=LAPTOP-54NIAI63\\SHEILLOAGRA;Initial Catalog=DBAkademikADO;Integrated Security=True"
+               );
 
-       
+            conn.Open();
+        }
+
+      
+
